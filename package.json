@@ -1,0 +1,11 @@
+{
+  "name": "dark-depths-webapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Учебный веб-проект: демонстрация DOM API и CSS-стилей, структурирован по client/server/common.",
+  "main": "server/static-server.js",
+  "scripts": {
+    "start": "node server/static-server.js"
+  },
+  "license": "UNLICENSED"
+}
